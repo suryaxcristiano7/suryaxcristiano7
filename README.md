@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.svg" alt="Surya Chakraborty — Cybersecurity, Android Development, Linux" width="900"/>
+<img src="header.svg" alt="Suryaxcristiano — Surya Chakraborty, 19 — Cybersecurity, Android Development, Linux" width="900"/>
 
 <img src="terminal.svg" alt="Terminal: kali@surya whoami, focus and projects" width="900"/>
 
@@ -10,9 +10,11 @@
 
 <a href="https://github.com/suryaxcristiano7/ApkBuilder-Skill"><img src="project-apkbuilder.svg" alt="ApkBuilder-Skill — Android APK build methodology" width="900"/></a>
 
-<img src="contact.svg" alt="Open to internships and collaboration" width="900"/>
+<a href="https://suryaxcristiano.me"><img src="portfolio.svg" alt="View Full Portfolio — suryaxcristiano.me" width="900"/></a>
 
-<a href="https://suryaxcristiano.me"><img src="button-portfolio.svg" alt="Portfolio — suryaxcristiano.me" width="440"/></a>
-<a href="mailto:suryacr7official@gmail.com"><img src="button-email.svg" alt="Email — suryacr7official@gmail.com" width="440"/></a>
+<img src="contact.svg" alt="Contact — open to internships and collaboration" width="900"/>
+
+<a href="https://t.me/SuryaXCristiano"><img src="button-telegram.svg" alt="Telegram — t.me/SuryaXCristiano" width="440"/></a>
+<a href="mailto:suryacr7official@gmail.com"><img src="button-gmail.svg" alt="Gmail — suryacr7official@gmail.com" width="440"/></a>
 
 </div>
