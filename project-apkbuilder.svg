@@ -3,7 +3,7 @@
 <stop offset="0" stop-color="#060b16"/><stop offset=".55" stop-color="#0a1526"/><stop offset="1" stop-color="#07202b"/>
 </linearGradient>
 <linearGradient id="acca" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#2f81f7"/><stop offset=".6" stop-color="#38bdf8"/><stop offset="1" stop-color="#14b8a6"/>
+<stop offset="0" stop-color="#10b981"/><stop offset=".6" stop-color="#34d399"/><stop offset="1" stop-color="#14b8a6"/>
 <animate attributeName="x1" values="-0.6;0.4;-0.6" dur="7s" repeatCount="indefinite"/>
 <animate attributeName="x2" values="0.4;1.4;0.4" dur="7s" repeatCount="indefinite"/>
 </linearGradient>
@@ -11,7 +11,7 @@
 <stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
 </linearGradient>
 <radialGradient id="glowa" cx=".85" cy="0" r=".9">
-<stop offset="0" stop-color="#2f81f7" stop-opacity=".20"/><stop offset=".55" stop-color="#14b8a6" stop-opacity=".06"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+<stop offset="0" stop-color="#10b981" stop-opacity=".20"/><stop offset=".55" stop-color="#14b8a6" stop-opacity=".06"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
 </radialGradient>
 </defs><rect width="900" height="128" rx="16" fill="url(#bga)" stroke="#1d3a5f"/><rect width="900" height="128" rx="16" fill="url(#glowa)"/>
 <rect x="0" y="0" width="5" height="128" fill="url(#acca)"><animate attributeName="height" from="0" to="128" begin="0.3s" dur="0.9s" fill="freeze"/></rect>
