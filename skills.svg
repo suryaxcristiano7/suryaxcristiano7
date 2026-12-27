@@ -4,14 +4,17 @@
 <stop offset="0" stop-color="#070b0e"/><stop offset=".5" stop-color="#05080b"/>
 <stop offset="1" stop-color="#04070a"/></linearGradient>
 <radialGradient id="orbs0" cx=".5" cy=".5" r=".5">
-<stop offset="0" stop-color="#059669" stop-opacity="0.4"/>
-<stop offset=".55" stop-color="#059669" stop-opacity="0.18"/>
+<stop offset="0" stop-color="#059669" stop-opacity="0.34"/>
+<stop offset=".35" stop-color="#059669" stop-opacity="0.20"/>
+<stop offset=".65" stop-color="#059669" stop-opacity="0.08"/>
 <stop offset="1" stop-color="#059669" stop-opacity="0"/></radialGradient><radialGradient id="orbs1" cx=".5" cy=".5" r=".5">
-<stop offset="0" stop-color="#d97706" stop-opacity="0.34"/>
-<stop offset=".55" stop-color="#d97706" stop-opacity="0.15"/>
+<stop offset="0" stop-color="#d97706" stop-opacity="0.29"/>
+<stop offset=".35" stop-color="#d97706" stop-opacity="0.17"/>
+<stop offset=".65" stop-color="#d97706" stop-opacity="0.07"/>
 <stop offset="1" stop-color="#d97706" stop-opacity="0"/></radialGradient><radialGradient id="orbs2" cx=".5" cy=".5" r=".5">
-<stop offset="0" stop-color="#0284c7" stop-opacity="0.42"/>
-<stop offset=".55" stop-color="#0284c7" stop-opacity="0.19"/>
+<stop offset="0" stop-color="#0284c7" stop-opacity="0.36"/>
+<stop offset=".35" stop-color="#0284c7" stop-opacity="0.21"/>
+<stop offset=".65" stop-color="#0284c7" stop-opacity="0.08"/>
 <stop offset="1" stop-color="#0284c7" stop-opacity="0"/></radialGradient>
 <linearGradient id="glasss" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="#ffffff" stop-opacity=".11"/>
@@ -30,20 +33,24 @@
 <stop offset="0" stop-color="#fff" stop-opacity="0"/>
 <stop offset=".5" stop-color="#fff" stop-opacity=".09"/>
 <stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="vigs" cx=".5" cy=".42" r=".85">
+<stop offset=".55" stop-color="#000" stop-opacity="0"/>
+<stop offset="1" stop-color="#000" stop-opacity=".38"/></radialGradient>
 <filter id="softs" x="-40%" y="-40%" width="180%" height="180%">
 <feGaussianBlur stdDeviation="18"/></filter>
 </defs>
 <rect width="900" height="344" fill="url(#bases)"/>
-<circle cx="120" cy="30" r="280" fill="url(#orbs0)">
+<circle cx="120" cy="30" r="280" fill="url(#orbs0)" filter="url(#softs)">
 <animate attributeName="cx" values="120;175;120" dur="14s" repeatCount="indefinite"/>
 <animate attributeName="cy" values="30;70;30" dur="17s" repeatCount="indefinite"/>
-</circle><circle cx="480" cy="360" r="300" fill="url(#orbs1)">
+</circle><circle cx="480" cy="360" r="300" fill="url(#orbs1)" filter="url(#softs)">
 <animate attributeName="cx" values="480;420;480" dur="17s" repeatCount="indefinite"/>
 <animate attributeName="cy" values="360;320;360" dur="20s" repeatCount="indefinite"/>
-</circle><circle cx="830" cy="60" r="280" fill="url(#orbs2)">
+</circle><circle cx="830" cy="60" r="280" fill="url(#orbs2)" filter="url(#softs)">
 <animate attributeName="cx" values="830;775;830" dur="15s" repeatCount="indefinite"/>
 <animate attributeName="cy" values="60;110;60" dur="18s" repeatCount="indefinite"/>
 </circle>
+<rect width="900" height="344" fill="url(#vigs)"/>
 <rect x="16" y="20" width="868" height="318" rx="30" fill="#000" opacity=".55" filter="url(#softs)"/>
 <rect x="12" y="10" width="876" height="324" rx="30" fill="url(#glasss)"/>
 <ellipse cx="204.72" cy="16" rx="367.91999999999996" ry="178.20000000000002" fill="url(#specs)"/>
