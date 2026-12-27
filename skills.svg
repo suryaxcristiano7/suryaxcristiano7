@@ -1,110 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="Skills: security, development and platforms">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="348" viewBox="0 0 900 348" role="img">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#0a1220"/><stop offset=".55" stop-color="#0a1622"/>
-<stop offset="1" stop-color="#07141a"/></linearGradient>
-<radialGradient id="glow" cx=".92" cy="0" r=".75">
-<stop offset="0" stop-color="#3a2a0d" stop-opacity=".55"/>
-<stop offset="1" stop-color="#3a2a0d" stop-opacity="0"/></radialGradient>
+<stop offset="0" stop-color="#0b1118"/><stop offset=".55" stop-color="#0a141c"/>
+<stop offset="1" stop-color="#071318"/></linearGradient>
+<radialGradient id="glow" cx=".94" cy="0" r=".8">
+<stop offset="0" stop-color="#3d2c0b" stop-opacity=".6"/>
+<stop offset="1" stop-color="#3d2c0b" stop-opacity="0"/></radialGradient>
 <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
 <stop offset="0" stop-color="#fff" stop-opacity="0"/>
-<stop offset=".5" stop-color="#fff" stop-opacity=".07"/>
+<stop offset=".5" stop-color="#fff" stop-opacity=".06"/>
 <stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="clip"><rect width="900" height="330" rx="18"/></clipPath>
+<clipPath id="clip"><rect width="900" height="348" rx="18"/></clipPath>
 </defs>
-<rect width="900" height="330" rx="18" fill="url(#bg)"/>
-<g clip-path="url(#clip)"><rect width="900" height="330" fill="url(#glow)"/>
-<rect x="-320" y="0" width="300" height="330" fill="url(#sheen)" transform="skewX(-18)">
-<animate attributeName="x" values="-420;1180" dur="7s" repeatCount="indefinite"/></rect></g>
-<rect x=".75" y=".75" width="898.5" height="328.5" rx="18" fill="none" stroke="#22364a" stroke-width="1.5"/>
-<rect x="0" y="26" width="3.5" height="278" rx="2" fill="#f5b544"/>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.067;1" begin="0s" dur="0.75s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.067;1" begin="0s" dur="0.75s" fill="freeze"/>
-<rect x="48" y="41" width="26" height="3.5" rx="2" fill="#f5b544"/>
-<text x="86" y="54" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" letter-spacing="3.5" fill="#f5b544">02 · SKILLS</text></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.176;1" begin="0s" dur="0.85s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.176;1" begin="0s" dur="0.85s" fill="freeze"/>
-<text x="852" y="54" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#64788c">$ apt list --installed | grep expertise</text></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.263;1" begin="0s" dur="0.95s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.263;1" begin="0s" dur="0.95s" fill="freeze"/>
-<text x="48" y="128" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#3ddc97">SECURITY</text>
-<text x="276" y="128" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#64788c">[installed]</text></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.444;1" begin="0s" dur="0.90s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.444;1" begin="0s" dur="0.90s" fill="freeze"/>
-<circle cx="52" cy="157" r="3.5" fill="#3ddc97"/>
-<text x="66" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#e8eef4">Kali Linux</text>
-<rect x="48" y="171" width="228" height="5" rx="2.5" fill="#1a2a3a"/>
-<rect x="48" y="171" width="209" height="5" rx="2.5" fill="#3ddc97">
-<animate attributeName="width" from="0" to="209" begin="0.55s" dur="0.9s" fill="freeze"/></rect></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.500;1" begin="0s" dur="1.00s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.500;1" begin="0s" dur="1.00s" fill="freeze"/>
-<circle cx="52" cy="195" r="3.5" fill="#3ddc97"/>
-<text x="66" y="200" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#e8eef4">Bash &amp; Linux admin</text>
-<rect x="48" y="209" width="228" height="5" rx="2.5" fill="#1a2a3a"/>
-<rect x="48" y="209" width="200" height="5" rx="2.5" fill="#3ddc97">
-<animate attributeName="width" from="0" to="200" begin="0.65s" dur="0.9s" fill="freeze"/></rect></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.545;1" begin="0s" dur="1.10s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.545;1" begin="0s" dur="1.10s" fill="freeze"/>
-<circle cx="52" cy="233" r="3.5" fill="#3ddc97"/>
-<text x="66" y="238" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#e8eef4">Web security testing</text>
-<rect x="48" y="247" width="228" height="5" rx="2.5" fill="#1a2a3a"/>
-<rect x="48" y="247" width="173" height="5" rx="2.5" fill="#3ddc97">
-<animate attributeName="width" from="0" to="173" begin="0.75s" dur="0.9s" fill="freeze"/></rect></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.583;1" begin="0s" dur="1.20s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.583;1" begin="0s" dur="1.20s" fill="freeze"/>
-<circle cx="52" cy="271" r="3.5" fill="#3ddc97"/>
-<text x="66" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#e8eef4">Android internals</text>
-<rect x="48" y="285" width="228" height="5" rx="2.5" fill="#1a2a3a"/>
-<rect x="48" y="285" width="191" height="5" rx="2.5" fill="#3ddc97">
-<animate attributeName="width" from="0" to="191" begin="0.8500000000000001s" dur="0.9s" fill="freeze"/></rect></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.381;1" begin="0s" dur="1.13s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.381;1" begin="0s" dur="1.13s" fill="freeze"/>
-<text x="320" y="128" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#f5b544">DEVELOPMENT</text>
-<text x="548" y="128" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#64788c">[installed]</text></g>
-<line x1="296" y1="112" x2="296" y2="292" stroke="#22364a" stroke-width="1.5"/>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.537;1" begin="0s" dur="1.08s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.537;1" begin="0s" dur="1.08s" fill="freeze"/>
-<circle cx="324" cy="157" r="3.5" fill="#f5b544"/>
-<text x="338" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#e8eef4">Java · Kotlin</text>
-<rect x="320" y="171" width="228" height="5" rx="2.5" fill="#1a2a3a"/>
-<rect x="320" y="171" width="205" height="5" rx="2.5" fill="#f5b544">
-<animate attributeName="width" from="0" to="205" begin="0.73s" dur="0.9s" fill="freeze"/></rect></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.576;1" begin="0s" dur="1.18s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.576;1" begin="0s" dur="1.18s" fill="freeze"/>
-<circle cx="324" cy="195" r="3.5" fill="#f5b544"/>
-<text x="338" y="200" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#e8eef4">Python</text>
-<rect x="320" y="209" width="228" height="5" rx="2.5" fill="#1a2a3a"/>
-<rect x="320" y="209" width="186" height="5" rx="2.5" fill="#f5b544">
-<animate attributeName="width" from="0" to="186" begin="0.83s" dur="0.9s" fill="freeze"/></rect></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.609;1" begin="0s" dur="1.28s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.609;1" begin="0s" dur="1.28s" fill="freeze"/>
-<circle cx="324" cy="233" r="3.5" fill="#f5b544"/>
-<text x="338" y="238" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#e8eef4">JavaScript</text>
-<rect x="320" y="247" width="228" height="5" rx="2.5" fill="#1a2a3a"/>
-<rect x="320" y="247" width="177" height="5" rx="2.5" fill="#f5b544">
-<animate attributeName="width" from="0" to="177" begin="0.9299999999999999s" dur="0.9s" fill="freeze"/></rect></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.638;1" begin="0s" dur="1.38s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.638;1" begin="0s" dur="1.38s" fill="freeze"/>
-<circle cx="324" cy="271" r="3.5" fill="#f5b544"/>
-<text x="338" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#e8eef4">HTML / CSS</text>
-<rect x="320" y="285" width="228" height="5" rx="2.5" fill="#1a2a3a"/>
-<rect x="320" y="285" width="196" height="5" rx="2.5" fill="#f5b544">
-<animate attributeName="width" from="0" to="196" begin="1.03s" dur="0.9s" fill="freeze"/></rect></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.466;1" begin="0s" dur="1.31s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.466;1" begin="0s" dur="1.31s" fill="freeze"/>
-<text x="592" y="128" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="2.5" fill="#38bdf8">PLATFORMS</text>
-<text x="820" y="128" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#64788c">[installed]</text></g>
-<line x1="568" y1="112" x2="568" y2="292" stroke="#22364a" stroke-width="1.5"/>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.603;1" begin="0s" dur="1.26s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.603;1" begin="0s" dur="1.26s" fill="freeze"/>
-<circle cx="596" cy="157" r="3.5" fill="#38bdf8"/>
-<text x="610" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#e8eef4">Android</text>
-<rect x="592" y="171" width="228" height="5" rx="2.5" fill="#1a2a3a"/>
-<rect x="592" y="171" width="209" height="5" rx="2.5" fill="#38bdf8">
-<animate attributeName="width" from="0" to="209" begin="0.91s" dur="0.9s" fill="freeze"/></rect></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.632;1" begin="0s" dur="1.36s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.632;1" begin="0s" dur="1.36s" fill="freeze"/>
-<circle cx="596" cy="195" r="3.5" fill="#38bdf8"/>
-<text x="610" y="200" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#e8eef4">Linux</text>
-<rect x="592" y="209" width="228" height="5" rx="2.5" fill="#1a2a3a"/>
-<rect x="592" y="209" width="200" height="5" rx="2.5" fill="#38bdf8">
-<animate attributeName="width" from="0" to="200" begin="1.01s" dur="0.9s" fill="freeze"/></rect></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.658;1" begin="0s" dur="1.46s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.658;1" begin="0s" dur="1.46s" fill="freeze"/>
-<circle cx="596" cy="233" r="3.5" fill="#38bdf8"/>
-<text x="610" y="238" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#e8eef4">Git &amp; GitHub</text>
-<rect x="592" y="247" width="228" height="5" rx="2.5" fill="#1a2a3a"/>
-<rect x="592" y="247" width="193" height="5" rx="2.5" fill="#38bdf8">
-<animate attributeName="width" from="0" to="193" begin="1.11s" dur="0.9s" fill="freeze"/></rect></g>
-<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.679;1" begin="0s" dur="1.56s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.679;1" begin="0s" dur="1.56s" fill="freeze"/>
-<circle cx="596" cy="271" r="3.5" fill="#38bdf8"/>
-<text x="610" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#e8eef4">Open source</text>
-<rect x="592" y="285" width="228" height="5" rx="2.5" fill="#1a2a3a"/>
-<rect x="592" y="285" width="182" height="5" rx="2.5" fill="#38bdf8">
-<animate attributeName="width" from="0" to="182" begin="1.21s" dur="0.9s" fill="freeze"/></rect></g>
-
+<rect width="900" height="348" rx="18" fill="url(#bg)"/>
+<g clip-path="url(#clip)"><rect width="900" height="348" fill="url(#glow)"/>
+<rect x="-340" y="0" width="300" height="348" fill="url(#sheen)" transform="skewX(-18)">
+<animateTransform attributeName="transform" type="translate" from="0 0" to="1500 0"
+ dur="7s" begin="1s" repeatCount="indefinite" additive="sum"/></rect>
+<rect x="0" y="0" width="4" height="348" fill="#f5b544"/></g>
+<rect x=".5" y=".5" width="899" height="347" rx="18" fill="none" stroke="#22303c"/>
+<rect x="48" y="42" width="26" height="3" rx="1.5" fill="#f5b544"/><text x="88" y="52" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="4" fill="#f5b544">02 · CAPABILITIES</text><text x="852" y="52" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="2" fill="#6b7f8c">VERIFIED SKILL MATRIX</text>
+<g transform="translate(82.0 128)">
+<circle r="30" fill="none" stroke="#1c2a35" stroke-width="7"/>
+<circle r="30" fill="none" stroke="#34d399" stroke-width="7" stroke-linecap="round"
+ stroke-dasharray="173.4 188.5" transform="rotate(-90)">
+<animate attributeName="stroke-dasharray" values="0 188.5;173.4 188.5"
+ dur="1.8s" begin="0.2s" fill="freeze"/></circle>
+<text y="6" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#eef4f6">92</text></g>
+<text x="132.0" y="122" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="2.5" fill="#34d399">SECURITY</text>
+<text x="132.0" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#6b7f8c">proficiency index</text>
+<circle cx="52.0" cy="191" r="3.5" fill="#34d399"/>
+<text x="66.0" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#eef4f6">Kali Linux</text>
+<rect x="48.0" y="205" width="233" height="4" rx="2" fill="#1c2a35"/>
+<rect x="48.0" y="205" width="222" height="4" rx="2" fill="#34d399">
+<animate attributeName="width" values="0;222" dur="1.4s" begin="0.3s" fill="freeze"/></rect>
+<circle cx="52.0" cy="231" r="3.5" fill="#34d399"/>
+<text x="66.0" y="236" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#eef4f6">Bash &amp; Linux admin</text>
+<rect x="48.0" y="245" width="233" height="4" rx="2" fill="#1c2a35"/>
+<rect x="48.0" y="245" width="205" height="4" rx="2" fill="#34d399">
+<animate attributeName="width" values="0;205" dur="1.4s" begin="0.3s" fill="freeze"/></rect>
+<circle cx="52.0" cy="271" r="3.5" fill="#34d399"/>
+<text x="66.0" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#eef4f6">Web security testing</text>
+<rect x="48.0" y="285" width="233" height="4" rx="2" fill="#1c2a35"/>
+<rect x="48.0" y="285" width="191" height="4" rx="2" fill="#34d399">
+<animate attributeName="width" values="0;191" dur="1.4s" begin="0.3s" fill="freeze"/></rect>
+<circle cx="52.0" cy="311" r="3.5" fill="#34d399"/>
+<text x="66.0" y="316" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#eef4f6">Android internals</text>
+<rect x="48.0" y="325" width="233" height="4" rx="2" fill="#1c2a35"/>
+<rect x="48.0" y="325" width="210" height="4" rx="2" fill="#34d399">
+<animate attributeName="width" values="0;210" dur="1.4s" begin="0.3s" fill="freeze"/></rect><line x1="309.33333333333337" y1="92" x2="309.33333333333337" y2="300" stroke="#1d2a35"/>
+<g transform="translate(363.33333333333337 128)">
+<circle r="30" fill="none" stroke="#1c2a35" stroke-width="7"/>
+<circle r="30" fill="none" stroke="#f5b544" stroke-width="7" stroke-linecap="round"
+ stroke-dasharray="165.9 188.5" transform="rotate(-90)">
+<animate attributeName="stroke-dasharray" values="0 188.5;165.9 188.5"
+ dur="1.8s" begin="0.45s" fill="freeze"/></circle>
+<text y="6" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#eef4f6">88</text></g>
+<text x="413.33333333333337" y="122" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="2.5" fill="#f5b544">DEVELOPMENT</text>
+<text x="413.33333333333337" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#6b7f8c">proficiency index</text>
+<circle cx="333.33333333333337" cy="191" r="3.5" fill="#f5b544"/>
+<text x="347.33333333333337" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#eef4f6">Java · Kotlin</text>
+<rect x="329.33333333333337" y="205" width="233" height="4" rx="2" fill="#1c2a35"/>
+<rect x="329.33333333333337" y="205" width="210" height="4" rx="2" fill="#f5b544">
+<animate attributeName="width" values="0;210" dur="1.4s" begin="0.5s" fill="freeze"/></rect>
+<circle cx="333.33333333333337" cy="231" r="3.5" fill="#f5b544"/>
+<text x="347.33333333333337" y="236" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#eef4f6">Python</text>
+<rect x="329.33333333333337" y="245" width="233" height="4" rx="2" fill="#1c2a35"/>
+<rect x="329.33333333333337" y="245" width="196" height="4" rx="2" fill="#f5b544">
+<animate attributeName="width" values="0;196" dur="1.4s" begin="0.5s" fill="freeze"/></rect>
+<circle cx="333.33333333333337" cy="271" r="3.5" fill="#f5b544"/>
+<text x="347.33333333333337" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#eef4f6">JavaScript</text>
+<rect x="329.33333333333337" y="285" width="233" height="4" rx="2" fill="#1c2a35"/>
+<rect x="329.33333333333337" y="285" width="182" height="4" rx="2" fill="#f5b544">
+<animate attributeName="width" values="0;182" dur="1.4s" begin="0.5s" fill="freeze"/></rect>
+<circle cx="333.33333333333337" cy="311" r="3.5" fill="#f5b544"/>
+<text x="347.33333333333337" y="316" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#eef4f6">HTML / CSS</text>
+<rect x="329.33333333333337" y="325" width="233" height="4" rx="2" fill="#1c2a35"/>
+<rect x="329.33333333333337" y="325" width="201" height="4" rx="2" fill="#f5b544">
+<animate attributeName="width" values="0;201" dur="1.4s" begin="0.5s" fill="freeze"/></rect><line x1="590.6666666666667" y1="92" x2="590.6666666666667" y2="300" stroke="#1d2a35"/>
+<g transform="translate(644.6666666666667 128)">
+<circle r="30" fill="none" stroke="#1c2a35" stroke-width="7"/>
+<circle r="30" fill="none" stroke="#38bdf8" stroke-width="7" stroke-linecap="round"
+ stroke-dasharray="169.6 188.5" transform="rotate(-90)">
+<animate attributeName="stroke-dasharray" values="0 188.5;169.6 188.5"
+ dur="1.8s" begin="0.7s" fill="freeze"/></circle>
+<text y="6" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#eef4f6">90</text></g>
+<text x="694.6666666666667" y="122" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="2.5" fill="#38bdf8">PLATFORMS</text>
+<text x="694.6666666666667" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#6b7f8c">proficiency index</text>
+<circle cx="614.6666666666667" cy="191" r="3.5" fill="#38bdf8"/>
+<text x="628.6666666666667" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#eef4f6">Android</text>
+<rect x="610.6666666666667" y="205" width="233" height="4" rx="2" fill="#1c2a35"/>
+<rect x="610.6666666666667" y="205" width="219" height="4" rx="2" fill="#38bdf8">
+<animate attributeName="width" values="0;219" dur="1.4s" begin="0.7s" fill="freeze"/></rect>
+<circle cx="614.6666666666667" cy="231" r="3.5" fill="#38bdf8"/>
+<text x="628.6666666666667" y="236" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#eef4f6">Linux</text>
+<rect x="610.6666666666667" y="245" width="233" height="4" rx="2" fill="#1c2a35"/>
+<rect x="610.6666666666667" y="245" width="208" height="4" rx="2" fill="#38bdf8">
+<animate attributeName="width" values="0;208" dur="1.4s" begin="0.7s" fill="freeze"/></rect>
+<circle cx="614.6666666666667" cy="271" r="3.5" fill="#38bdf8"/>
+<text x="628.6666666666667" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#eef4f6">Git &amp; GitHub</text>
+<rect x="610.6666666666667" y="285" width="233" height="4" rx="2" fill="#1c2a35"/>
+<rect x="610.6666666666667" y="285" width="203" height="4" rx="2" fill="#38bdf8">
+<animate attributeName="width" values="0;203" dur="1.4s" begin="0.7s" fill="freeze"/></rect>
+<circle cx="614.6666666666667" cy="311" r="3.5" fill="#38bdf8"/>
+<text x="628.6666666666667" y="316" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#eef4f6">Open source</text>
+<rect x="610.6666666666667" y="325" width="233" height="4" rx="2" fill="#1c2a35"/>
+<rect x="610.6666666666667" y="325" width="187" height="4" rx="2" fill="#38bdf8">
+<animate attributeName="width" values="0;187" dur="1.4s" begin="0.7s" fill="freeze"/></rect>
 </svg>
