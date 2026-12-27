@@ -1,44 +1,51 @@
-<div align="center">
+# Surya Chakraborty
 
-[![Header][header-hero]][portfolio-url]
+**Cybersecurity student · Android developer · Linux enthusiast**
 
-</div>
+BTech CSE (Cybersecurity) at Brainware University, West Bengal, India. I build Android apps and study offensive security — mostly by taking systems apart to understand how they work, then building my own versions.
 
-<br>
+```console
+kali@surya:~$ whoami
+surya — cybersecurity student, android developer
 
-<div align="center">
+kali@surya:~$ cat focus.txt
+offensive security · android internals · linux · building in public
 
-[![WhoAmI Terminal][whoami-terminal]][portfolio-url]
+kali@surya:~$ ls ~/projects
+GlassTune/  ApkBuilder-Skill/  private-android-work/
+```
 
-</div>
+## What I do
 
-<br>
+- **Cybersecurity** — Kali Linux as my daily research environment, web application security testing on systems I own, and Android security internals (Magisk, LSPosed, ADB, app sandboxing).
+- **Android development** — native apps built from scratch with a focus on clean architecture, performance, and interfaces that feel premium.
+- **Open source** — I document what I learn so other developers can skip the mistakes I already made.
 
-<div align="center">
+## Skills
 
-<a href="https://www.instagram.com/suryaxcristiano7"><img src="instagram-card.svg" alt="Instagram"/></a>
-<a href="https://t.me/SuryaXCristiano"><img src="telegram-card.svg" alt="Telegram"/></a>
+| Area | Tools & technologies |
+| --- | --- |
+| Security | Kali Linux, Linux administration, Bash, web security testing, Android internals |
+| Development | Java, Kotlin, Python, JavaScript, HTML/CSS |
+| Platforms | Android, Linux, Git & GitHub |
+| Currently learning | Penetration testing methodology, network security, AI/ML foundations |
 
-</div>
+## Featured projects
 
-<br>
+**[GlassTune](https://github.com/suryaxcristiano7/GlassTune)** — a free Android music player built around YouTube Music and SoundCloud, with a liquid-glass interface and no account or subscription required.
 
-<div align="center">
+**[ApkBuilder-Skill](https://github.com/suryaxcristiano7/ApkBuilder-Skill)** — an open-source, documented methodology for building and signing Android APKs reliably, including a catalogue of real build failures and their fixes.
 
-<img src="divider.svg" alt="divider"/>
+Beyond these, I maintain a range of private Android projects — password managers, file encryption, notification sync, and developer tooling — available to discuss on request.
 
-</div>
+## Contact
 
-<br>
+- Portfolio: [suryaxcristiano.me](https://suryaxcristiano.me)
+- Email: [suryacr7official@gmail.com](mailto:suryacr7official@gmail.com)
 
-<div align="center">
+Open to internships, collaboration, and interesting security or Android work.
 
-<a href="https://suryaxcristiano.me"><img src="portfolio-button.svg" alt="Access Portfolio"/></a>
-
-</div>
-
-<!-- ============ REFERENCE LINKS (bulletproof, no raw HTML risk) ============ -->
-
-[header-hero]: header-hero.svg
-[whoami-terminal]: whoami-terminal.svg
-[portfolio-url]: https://suryaxcristiano.me
+```console
+kali@surya:~$ echo "thanks for stopping by"
+thanks for stopping by
+```
