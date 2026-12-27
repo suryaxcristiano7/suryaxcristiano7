@@ -1,24 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="128" viewBox="0 0 900 128" role="img"><defs>
-<linearGradient id="bga" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#060b16"/><stop offset=".55" stop-color="#0a1526"/><stop offset="1" stop-color="#07202b"/>
-</linearGradient>
-<linearGradient id="acca" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#10b981"/><stop offset=".6" stop-color="#34d399"/><stop offset="1" stop-color="#14b8a6"/>
-<animate attributeName="x1" values="-0.6;0.4;-0.6" dur="7s" repeatCount="indefinite"/>
-<animate attributeName="x2" values="0.4;1.4;0.4" dur="7s" repeatCount="indefinite"/>
-</linearGradient>
-<linearGradient id="sheena" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".14"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-</linearGradient>
-<radialGradient id="glowa" cx=".85" cy="0" r=".9">
-<stop offset="0" stop-color="#10b981" stop-opacity=".20"/><stop offset=".55" stop-color="#14b8a6" stop-opacity=".06"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
-</radialGradient>
-</defs><rect width="900" height="128" rx="16" fill="url(#bga)" stroke="#1d3a5f"/><rect width="900" height="128" rx="16" fill="url(#glowa)"/>
-<rect x="0" y="0" width="5" height="128" fill="url(#acca)"><animate attributeName="height" from="0" to="128" begin="0.3s" dur="0.9s" fill="freeze"/></rect>
-<g><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.8s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" begin="0.3s" dur="0.8s" fill="freeze"/>
-<text x="48" y="56" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#eef4fb">ApkBuilder-Skill</text>
-<text x="852" y="56" text-anchor="end" font-family="'JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#6f87a3">open source · tooling</text>
-<text x="48" y="90" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="16" fill="#a8bdd4">Open-source methodology for building &amp; signing Android APKs reliably, failures catalogued.</text></g>
-<rect x="-220" y="0" width="180" height="128" fill="url(#sheena)" transform="skewX(-18)">
-<animate attributeName="x" from="-260" to="1080" begin="0.8s" dur="1.6s" fill="freeze"/></rect>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" role="img" aria-label="ApkBuilder-Skill — Open-source methodology for building &amp; signing Android APKs reliably, failures catalogued.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0a1220"/><stop offset=".55" stop-color="#0a1622"/>
+<stop offset="1" stop-color="#07141a"/></linearGradient>
+<radialGradient id="glow" cx=".92" cy="0" r=".75">
+<stop offset="0" stop-color="#0d3532" stop-opacity=".55"/>
+<stop offset="1" stop-color="#0d3532" stop-opacity="0"/></radialGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#fff" stop-opacity="0"/>
+<stop offset=".5" stop-color="#fff" stop-opacity=".07"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="clip"><rect width="900" height="132" rx="18"/></clipPath>
+</defs>
+<rect width="900" height="132" rx="18" fill="url(#bg)"/>
+<g clip-path="url(#clip)"><rect width="900" height="132" fill="url(#glow)"/>
+<rect x="-320" y="0" width="300" height="132" fill="url(#sheen)" transform="skewX(-18)">
+<animate attributeName="x" values="-420;1180" dur="7s" repeatCount="indefinite"/></rect></g>
+<rect x=".75" y=".75" width="898.5" height="130.5" rx="18" fill="none" stroke="#22364a" stroke-width="1.5"/>
+<rect x="0" y="26" width="3.5" height="80" rx="2" fill="#2dd4bf"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.300;1" begin="0s" dur="1.00s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.300;1" begin="0s" dur="1.00s" fill="freeze"/>
+<text x="48" y="52" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="750" fill="#e8eef4">ApkBuilder-Skill</text>
+<circle cx="702" cy="45" r="6" fill="#2dd4bf"/>
+<text x="716" y="50" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13.5" fill="#9fb0c0">Docs · Tooling</text>
+<polyline points="842,40 852,50 842,60" fill="none" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<animate attributeName="opacity" values=".45;1;.45" dur="2.2s" repeatCount="indefinite"/></polyline>
+<text x="48" y="80" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#9fb0c0">Open-source methodology for building &amp; signing Android APKs reliably, failures catalogued.</text>
+<rect x="48" y="92" width="108" height="24" rx="12" fill="#12222f" stroke="#2dd4bf" stroke-opacity=".45"/><text x="102" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#2dd4bf">open-source</text><rect x="166.2" y="92" width="75" height="24" rx="12" fill="#12222f" stroke="#2dd4bf" stroke-opacity=".45"/><text x="204" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#2dd4bf">tooling</text><rect x="251.59999999999997" y="92" width="43" height="24" rx="12" fill="#12222f" stroke="#2dd4bf" stroke-opacity=".45"/><text x="273" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#2dd4bf">apk</text><rect x="304.19999999999993" y="92" width="125" height="24" rx="12" fill="#12222f" stroke="#2dd4bf" stroke-opacity=".45"/><text x="366" y="108" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#2dd4bf">documentation</text></g>
 </svg>
