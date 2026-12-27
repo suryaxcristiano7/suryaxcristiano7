@@ -4,13 +4,9 @@
 
 <img src="skills.svg" alt="02 Skills — security, development and platforms" width="900"/>
 
-<img src="projects.svg" alt="03 Projects — featured projects" width="900"/>
+<img src="projects-top.svg" alt="03 Projects — featured projects" width="900" align="top"/><a href="https://github.com/suryaxcristiano7/GlassTune"><img src="project-glasstune.svg" alt="GlassTune — free Android music player" width="900" align="top"/></a><a href="https://github.com/suryaxcristiano7/ApkBuilder-Skill"><img src="project-apkbuilder.svg" alt="ApkBuilder-Skill — Android APK build methodology" width="900" align="top"/></a><img src="projects-bottom.svg" alt="" width="900" align="top"/>
 
-<a href="https://github.com/suryaxcristiano7/GlassTune"><img src="project-glasstune.svg" alt="GlassTune — free Android music player" width="900"/></a>
-
-<a href="https://github.com/suryaxcristiano7/ApkBuilder-Skill"><img src="project-apkbuilder.svg" alt="ApkBuilder-Skill — Android APK build methodology" width="900"/></a>
-
-<a href="https://suryaxcristiano.me"><img src="portfolio.svg" alt="04 Contact and Portfolio — view full portfolio at suryaxcristiano.me" width="900"/></a>
+<a href="https://suryaxcristiano.me"><img src="portfolio.svg" alt="04 Portfolio — view full portfolio at suryaxcristiano.me" width="900"/></a>
 
 <img src="contact.svg" alt="Contact — open to internships and collaboration" width="900"/>
 
