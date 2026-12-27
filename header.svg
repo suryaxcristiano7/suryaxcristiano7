@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="216" viewBox="0 0 900 216" role="img">
+<rect width="900" height="216" rx="14" fill="#11151c" stroke="#232a35"/>
+
+<g><animate attributeName="opacity" from="0" to="1" begin="0.05s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" begin="0.05s" dur="0.7s" fill="freeze"/><circle cx="53" cy="52" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="68" y="57" font-family="'JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#9aa4b2">kali@surya:~$</text>
+<text x="180" y="57" font-family="'JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#e6edf3">whoami</text></g>
+<g><animate attributeName="opacity" from="0" to="1" begin="0.25s" dur="0.8s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" begin="0.25s" dur="0.8s" fill="freeze"/><text x="48" y="122" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#e6edf3">Surya Chakraborty</text></g>
+<g><animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" begin="0.5s" dur="0.7s" fill="freeze"/><text x="48" y="158" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="19" fill="#9aa4b2">Cybersecurity <tspan fill="#367bf0">·</tspan> Android Development <tspan fill="#367bf0">·</tspan> Linux</text></g>
+<rect x="48" y="182" width="804" height="2" rx="1" fill="#367bf0">
+<animate attributeName="width" from="0" to="804" begin="0.7s" dur="1.1s" fill="freeze"/></rect>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" role="img">
+<rect width="900" height="132" rx="14" fill="#11151c" stroke="#232a35"/>
+
+<rect x="0" y="0" width="4" height="132" fill="#367bf0">
+<animate attributeName="height" from="0" to="132" begin="0.15s" dur="0.8s" fill="freeze"/></rect>
+<g><animate attributeName="opacity" from="0" to="1" begin="0.25s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" begin="0.25s" dur="0.7s" fill="freeze"/><text x="48" y="54" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e6edf3">GlassTune</text>
+<text x="852" y="54" text-anchor="end" font-family="'JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#6b7686">android · music</text></g>
+<g><animate attributeName="opacity" from="0" to="1" begin="0.44999999999999996s" dur="0.7s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" begin="0.44999999999999996s" dur="0.7s" fill="freeze"/><text x="48" y="90" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="16" fill="#9aa4b2">Free Android music player — YouTube Music &amp; SoundCloud, liquid-glass UI, no account needed.</text></g>
+<rect x="-220" y="0" width="180" height="132" fill="#ffffff" opacity="0.05" transform="skewX(-18)">
+<animate attributeName="x" from="-220" to="960" begin="0.65s" dur="1.4s" fill="freeze"/></rect>
+</svg>
