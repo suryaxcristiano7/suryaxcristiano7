@@ -4,9 +4,9 @@
 <stop offset="0" stop-color="#070b0e"/><stop offset=".5" stop-color="#05080b"/>
 <stop offset="1" stop-color="#04070a"/></linearGradient>
 <radialGradient id="orbt0" cx=".5" cy=".5" r=".5">
-<stop offset="0" stop-color="#0284c7" stop-opacity="0.51"/>
-<stop offset=".35" stop-color="#0284c7" stop-opacity="0.30"/>
-<stop offset=".65" stop-color="#0284c7" stop-opacity="0.12"/>
+<stop offset="0" stop-color="#0284c7" stop-opacity="0.47"/>
+<stop offset=".35" stop-color="#0284c7" stop-opacity="0.28"/>
+<stop offset=".65" stop-color="#0284c7" stop-opacity="0.11"/>
 <stop offset="1" stop-color="#0284c7" stop-opacity="0"/></radialGradient><radialGradient id="orbt1" cx=".5" cy=".5" r=".5">
 <stop offset="0" stop-color="#0f766e" stop-opacity="0.29"/>
 <stop offset=".35" stop-color="#0f766e" stop-opacity="0.17"/>
