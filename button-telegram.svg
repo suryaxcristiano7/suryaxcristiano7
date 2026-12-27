@@ -1,37 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="96" viewBox="0 0 440 96" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="104" viewBox="0 0 440 104" role="img">
 <defs>
-<linearGradient id="bgtg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06283f"><animate attributeName="stop-color" values="#06283f;#075e75;#06283f" dur="6s" repeatCount="indefinite"/></stop><stop offset="0.55" stop-color="#0a3d66"><animate attributeName="stop-color" values="#0a3d66;#0a3d66;#0a3d66" dur="6s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#075e75"><animate attributeName="stop-color" values="#075e75;#06283f;#075e75" dur="6s" repeatCount="indefinite"/></stop></linearGradient>
-<linearGradient id="shtg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<radialGradient id="gltg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2fb9ec" stop-opacity=".55"/><stop offset="1" stop-color="#2fb9ec" stop-opacity="0"/></radialGradient>
-<clipPath id="cltg"><rect width="440" height="96" rx="20"/></clipPath>
+<linearGradient id="baset" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#070b0e"/><stop offset=".5" stop-color="#05080b"/>
+<stop offset="1" stop-color="#04070a"/></linearGradient>
+<radialGradient id="orbt0" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#0284c7" stop-opacity="0.6"/>
+<stop offset=".55" stop-color="#0284c7" stop-opacity="0.27"/>
+<stop offset="1" stop-color="#0284c7" stop-opacity="0"/></radialGradient><radialGradient id="orbt1" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#0f766e" stop-opacity="0.34"/>
+<stop offset=".55" stop-color="#0f766e" stop-opacity="0.15"/>
+<stop offset="1" stop-color="#0f766e" stop-opacity="0"/></radialGradient>
+<linearGradient id="glasst" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff" stop-opacity=".11"/>
+<stop offset=".45" stop-color="#ffffff" stop-opacity=".045"/>
+<stop offset="1" stop-color="#ffffff" stop-opacity=".02"/></linearGradient>
+<linearGradient id="edget" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#fff" stop-opacity="0"/>
+<stop offset=".18" stop-color="#fff" stop-opacity=".75"/>
+<stop offset=".55" stop-color="#fff" stop-opacity=".95"/>
+<stop offset=".85" stop-color="#fff" stop-opacity=".55"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="spect" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#fff" stop-opacity=".16"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="sheent" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#fff" stop-opacity="0"/>
+<stop offset=".5" stop-color="#fff" stop-opacity=".09"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="softt" x="-40%" y="-40%" width="180%" height="180%">
+<feGaussianBlur stdDeviation="18"/></filter>
 </defs>
-<rect width="440" height="96" rx="20" fill="url(#bgtg)"/>
-<circle cx="52" cy="48" r="46" fill="url(#gltg)">
-<animate attributeName="r" values="40;52;40" dur="3.2s" repeatCount="indefinite"/>
-<animate attributeName="opacity" values=".7;1;.7" dur="3.2s" repeatCount="indefinite"/></circle>
-<g>
-<animate attributeName="opacity" from="0" to="1" begin="0.1s" dur="0.7s" fill="freeze"/>
-<animateTransform attributeName="transform" type="translate" from="0 8" to="0 0" begin="0.1s" dur="0.7s" fill="freeze"/>
-<g>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.8s" repeatCount="indefinite"/>
-<circle cx="52" cy="48" r="30" fill="#229ED9"/>
-<circle cx="52" cy="48" r="30" fill="none" stroke="#7fd0f5" stroke-width="2" opacity=".8">
-<animate attributeName="r" values="30;36;30" dur="2.8s" repeatCount="indefinite"/>
-<animate attributeName="opacity" values=".8;0;.8" dur="2.8s" repeatCount="indefinite"/></circle>
-<path d="M37 49.5 L69.5 34.5 C71 33.9 72.4 35 71.9 36.7 L66.5 64.6 C66.1 66.4 64 67.1 62.6 66 L52.8 58.6 L48.4 63.3 C47.6 64.2 46.2 63.7 46.1 62.5 L45.4 54.1 Z" fill="#ffffff"/>
-<path d="M52.8 58.6 L67.2 39 L49.2 52.6 Z" fill="#cfe9f7"/>
-</g>
-<text x="102" y="45" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#ffffff">Telegram</text>
-<text x="102" y="72" font-family="'JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="16" fill="#c7d8ee">t.me/SuryaXCristiano</text>
-<g stroke="#2fb9ec" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M404 38 L416 48 L404 58">
-<animateTransform attributeName="transform" type="translate" values="0 0;5 0;0 0" dur="1.8s" repeatCount="indefinite"/>
-<animate attributeName="opacity" values=".45;1;.45" dur="1.8s" repeatCount="indefinite"/>
-</path></g>
-</g>
-<rect x="-190" y="0" width="140" height="96" fill="url(#shtg)" transform="skewX(-18)" clip-path="url(#cltg)">
-<animate attributeName="x" values="-210;560;560" keyTimes="0;.32;1" dur="3.8s" begin="0.1s" repeatCount="indefinite"/></rect>
-<rect x="1" y="1" width="438" height="94" rx="19" fill="none" stroke="#2fb9ec" stroke-width="2" stroke-dasharray="120 980" stroke-linecap="round" opacity=".9">
-<animate attributeName="stroke-dashoffset" values="1100;0" dur="4.5s" repeatCount="indefinite"/></rect>
-<rect x="1" y="1" width="438" height="94" rx="19" fill="none" stroke="#2a4a73" stroke-width="1.5"/>
+<rect width="440" height="104" rx="24" fill="url(#baset)"/>
+<circle cx="60" cy="10" r="170" fill="url(#orbt0)">
+<animate attributeName="cx" values="60;95;60" dur="11s" repeatCount="indefinite"/>
+<animate attributeName="cy" values="10;35;10" dur="14s" repeatCount="indefinite"/>
+</circle><circle cx="410" cy="110" r="160" fill="url(#orbt1)">
+<animate attributeName="cx" values="410;380;410" dur="13s" repeatCount="indefinite"/>
+<animate attributeName="cy" values="110;90;110" dur="16s" repeatCount="indefinite"/>
+</circle>
+<rect x="9" y="15" width="422" height="88" rx="22" fill="#000" opacity=".55" filter="url(#softt)"/>
+<rect x="5" y="5" width="430" height="94" rx="22" fill="url(#glasst)"/>
+<ellipse cx="99.6" cy="11" rx="180.6" ry="51.7" fill="url(#spect)"/>
+<rect x="6.5" y="6.5" width="427" height="91" rx="20" fill="none" stroke="#38bdf8" stroke-opacity=".22" stroke-width="1"/>
+<rect x="5.75" y="5.75" width="428.5" height="92.5" rx="21" fill="none" stroke="#ffffff" stroke-opacity=".20" stroke-width="1.5"/>
+<path d="M 27 6.6 L 413 6.6" stroke="url(#edget)" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M 27 97.4 L 413 97.4" stroke="#ffffff" stroke-opacity=".07" stroke-width="1.4" stroke-linecap="round"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.031;0.171" dur="3.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0" keyTimes="0;0.031;0.171" dur="3.2s" fill="freeze"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.8s" repeatCount="indefinite"/>
+<circle cx="54" cy="52" r="30" fill="#229ED9"/>
+<circle cx="54" cy="52" r="30" fill="none" stroke="#a5dcf7" stroke-width="1.6" opacity=".75"/>
+<ellipse cx="44" cy="36" rx="17" ry="9" fill="#ffffff" opacity=".28"/>
+<path d="M39 53.5 L71.5 38.5 C73 37.9 74.4 39 73.9 40.7 L68.5 68.6 C68.1 70.4 66 71.1 64.6 70 L54.8 62.6 L50.4 67.3 C49.6 68.2 48.2 67.7 48.1 66.5 L47.4 58.1 Z" fill="#ffffff"/>
+<path d="M54.8 62.6 L69.2 43 L51.2 56.6 Z" fill="#cfe9f7"/></g>
+<text x="104" y="50" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#f4f8f9">Telegram</text>
+<text x="104" y="78" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#b8c6cc">t.me/SuryaXCristiano</text>
+<path d="M 398 40 L 412 52 L 398 64" stroke="#38bdf8" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<animateTransform attributeName="transform" type="translate" values="0 0;5 0;0 0" dur="1.8s" repeatCount="indefinite"/></path></g>
+<clipPath id="clipt"><rect x="5" y="5" width="430" height="94" rx="22"/></clipPath>
+<g clip-path="url(#clipt)"><rect x="-355" y="-35" width="320" height="174" fill="url(#sheent)" transform="skewX(-16)">
+<animateTransform attributeName="transform" type="translate" values="0 0;1190 0;1190 0" keyTimes="0;.38;1" dur="6s" begin="0.7s" repeatCount="indefinite" additive="sum"/></rect></g>
 </svg>
